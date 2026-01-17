@@ -94,163 +94,7 @@ Combat social isolation by creating a platform where:
 
 ---
 
-## 📂 Project Structure
 
-```
-THENDXCZ/
-├── client/                    # Frontend React application
-│   ├── src/
-│   │   ├── components/        # Reusable UI components
-│   │   │   ├── ui/           # Radix UI component library
-│   │   │   ├── BottomNav.tsx # Mobile bottom navigation
-│   │   │   └── TopBar.tsx    # App header/top bar
-│   │   ├── hooks/            # Custom React hooks
-│   │   │   ├── useAuth.ts    # Authentication hook
-│   │   │   └── use-toast.ts  # Toast notifications
-│   │   ├── lib/              # Utility libraries
-│   │   │   ├── api.ts        # API client functions
-│   │   │   ├── firebase.ts   # Firebase configuration
-│   │   │   └── utils.ts      # Helper utilities
-│   │   ├── pages/            # Page components
-│   │   │   ├── Home.tsx      # Map and user discovery
-│   │   │   ├── Chat.tsx      # Messaging interface
-│   │   │   ├── Reels.tsx     # Reels feed
-│   │   │   ├── CreateReel.tsx # Create new reel
-│   │   │   ├── Social.tsx    # Social connections
-│   │   │   ├── Profile.tsx   # User profile
-│   │   │   ├── Login.tsx     # Login page
-│   │   │   └── Register.tsx  # Registration page
-│   │   └── App.tsx           # Main app component
-│   ├── public/               # Static assets
-│   └── index.html            # HTML entry point
-├── functions/                 # Backend Express server
-│   ├── src/
-│   │   └── index.ts          # Express server entry
-│   ├── lib/                  # Compiled JavaScript
-│   └── package.json          # Backend dependencies
-├── server/                    # Development server
-│   ├── index.ts              # Server setup
-│   ├── routes.ts             # API routes
-│   ├── services/             # Business logic
-│   └── middleware/           # Auth middleware
-├── shared/                    # Shared code
-│   └── schema.ts             # Data schemas
-├── firebase.json              # Firebase configuration
-├── vite.config.ts            # Vite configuration
-└── package.json              # Root dependencies
-```
-
----
-
-## 🔧 Installation & Setup
-
-### **Prerequisites**
-- Node.js 18+ installed
-- Firebase account
-- Google Maps API key
-- Git
-
-### **1. Clone the Repository**
-```bash
-git clone https://github.com/XOZ3E/theendxcz.git
-cd THENDXCZ
-```
-
-### **2. Install Dependencies**
-```bash
-# Install root dependencies
-npm install
-
-# Install backend dependencies
-cd functions
-npm install
-cd ..
-```
-
-### **3. Environment Variables**
-
-Create a `.env` file in the root directory:
-
-```env
-VITE_FIREBASE_PROJECT_ID=your_project_id
-VITE_FIREBASE_APP_ID=your_app_id
-VITE_FIREBASE_API_KEY=your_api_key
-SESSION_SECRET=your_session_secret
-```
-
-### **4. Firebase Setup**
-```bash
-# Login to Firebase
-firebase login
-
-# Initialize Firebase (if not already done)
-firebase init
-
-# Select Hosting and Functions
-```
-
-### **5. Run Development Server**
-```bash
-# Start the development server
-npm run dev
-```
-
-Visit `http://localhost:5173` to see the app running locally.
-
----
-
-## 🚀 Deployment
-
-### **Frontend (Firebase Hosting)**
-```bash
-# Build the frontend
-npm run build
-
-# Deploy to Firebase Hosting
-firebase deploy --only hosting
-```
-
-### **Backend (Render)**
-
-**Render Configuration:**
-- **Root Directory:** `functions`
-- **Build Command:** `npm install && npm run build`
-- **Start Command:** `npm start`
-- **Environment Variables:** Set all required variables in Render dashboard
-
----
-
-## 📡 API Endpoints
-
-### **User Management**
-- `POST /api/users` - Create user profile
-- `GET /api/users/:id` - Get user by ID
-- `GET /api/users` - Get all users
-- `PATCH /api/users/:id` - Update user profile
-- `POST /api/users/:id/online` - Update online status
-
-### **Messaging**
-- `POST /api/messages` - Send message
-- `GET /api/messages/:userId` - Get messages with user
-- `GET /api/conversations` - Get all conversations
-
-### **Reels**
-- `POST /api/reels` - Create reel
-- `GET /api/reels` - Get reels feed
-- `POST /api/reels/:id/like` - Like reel
-- `DELETE /api/reels/:id/like` - Unlike reel
-
-### **Social**
-- `POST /api/follow/:userId` - Follow user
-- `DELETE /api/follow/:userId` - Unfollow user
-- `GET /api/followers/:userId` - Get followers
-- `GET /api/following/:userId` - Get following
-- `POST /api/connection-requests` - Send connection request
-- `POST /api/connection-requests/:id/accept` - Accept request
-- `POST /api/connection-requests/:id/reject` - Reject request
-- `GET /api/connection-requests` - Get pending requests
-
----
 
 ## 🎨 Design System
 
@@ -297,17 +141,6 @@ firebase deploy --only hosting
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
 
 ## 📝 License
 
@@ -319,26 +152,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Firebase** for backend services
 - **Radix UI** for accessible components
-- **Google Maps** for mapping functionality
 - **Tailwind CSS** for styling utilities
 - **Vite** for blazing-fast development
 
 ---
 
-## 📞 Contact & Support
 
-### **Join our Telegram Channel**
-Stay updated with the latest news, updates, and support:
 
-📢 **[Join THENCXCZ on Telegram](https://t.me/your_channel_name)**
-
-For bug reports and feature requests, please open an issue on GitHub.
-
----
-
-<div align="center">
-
-**Made with ❤️ by THENCXCZ Team**
+**Made with ❤️ by USELESS**
 
 [![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-theendxcz.web.app-6366f1?style=for-the-badge)](https://theendxcz.web.app)
 
