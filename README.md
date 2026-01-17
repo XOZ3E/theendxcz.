@@ -1,4 +1,4 @@
-# 🌍 SocialMapReels - Connect, Explore, Belong
+# 🌍 THENDXCZ - Connect, Explore, Belong
 
 > **A revolutionary social platform to combat loneliness through immersive 3D chat and location-based connections**
 
@@ -11,7 +11,7 @@
 ---
 
 ## 📖 Table of Contents
-- [What is SocialMapReels?](#-what-is-socialmapReels)
+- [What is THENDXCZ?](#-what-is-THENDXCZ)
 - [Key Features](#-key-features)
 - [Getting Started](#-getting-started)
 - [3D Chat Guide](#-3d-chat-guide)
@@ -23,9 +23,9 @@
 
 ---
 
-## 🎯 What is SocialMapReels?
+## 🎯 What is THENDXCZ?
 
-**SocialMapReels** is more than just a social network—it's a virtual space designed to help people overcome loneliness by connecting with others in meaningful ways. Whether you're exploring our immersive 3D chat world, discovering people nearby through our location features, or sharing moments through reels, we're here to help you build genuine connections.
+**THENDXCZ** is more than just a social network—it's a virtual space designed to help people overcome loneliness by connecting with others in meaningful ways. Whether you're exploring our immersive 3D chat world, discovering people nearby through our location features, or sharing moments through reels, we're here to help you build genuine connections.
 
 ### 🌟 Our Mission
 Combat social isolation by creating a platform where:
@@ -97,7 +97,7 @@ Combat social isolation by creating a platform where:
 ## 📂 Project Structure
 
 ```
-SocialMapReels/
+THENDXCZ/
 ├── client/                    # Frontend React application
 │   ├── src/
 │   │   ├── components/        # Reusable UI components
@@ -153,7 +153,7 @@ SocialMapReels/
 ### **1. Clone the Repository**
 ```bash
 git clone https://github.com/XOZ3E/theendxcz.git
-cd SocialMapReels
+cd THENDXCZ
 ```
 
 ### **2. Install Dependencies**
