@@ -1,5 +1,8 @@
 # 🌍 THENDXCZ - Connect, Explore, Belong
 
+
+[![Live](https://img.shields.io/badge/🌐%20Live%20Demo-theendxcz.web.app-6366f1?style=for-the-badge)](https://theendxcz.web.app)
+
 > **A revolutionary social platform to combat loneliness through immersive 3D chat and location-based connections**
 
 [![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://thendxcz.web.app)
